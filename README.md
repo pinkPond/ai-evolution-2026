@@ -118,6 +118,7 @@ Possible improvements include:
 Adding a limit to the rabbit population based on available food and habitat.
 
 10. Checks
+    
 | Check | Result |
 |---|---|
 | New points | Biggest error 0.0966 at the checking points, 0.102 at 1,000 new points |
