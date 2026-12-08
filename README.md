@@ -117,7 +117,14 @@ Possible improvements include:
 
 Adding a limit to the rabbit population based on available food and habitat.
 
-Including environmental factors such as seasons and weather.
+ Checks
+| Check | Result |
+|---|---|
+| New points | Biggest error 0.0966 at the checking points, 0.102 at 1,000 new points |
+| Must always be true | Holds at 92.8% of 2,000 moments |
+| 20% wrong-law test | The answer moves by 5.48; the model's own score did not warn us |
+
+**What the law leaves out:** a limit on how many rabbits the land can feed, and other sources of food for the foxes.Including environmental factors such as seasons and weather.
 
 Comparing the mathematical model with a model trained on simulated examples.
 
